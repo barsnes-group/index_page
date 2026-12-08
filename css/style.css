@@ -81,7 +81,6 @@ body {
     box-sizing: border-box;
     width: 299px;
     height: 155px;
-    margin: 0 auto;
     border: 1px solid #d3d3d3;
     border-radius: 5px;
     background-color: #f5f5f5;
@@ -93,6 +92,25 @@ body {
 .clickablebox:hover {
     border-color: black;
     background-color: #d3d3d3;
+}
+
+/* Left box ends just left of the horizontal center, as in the original */
+.clickableboxleft {
+    float: left;
+}
+
+/* Right box starts exactly at the horizontal center, as in the original */
+.clickableboxright {
+    float: right;
+}
+
+.csf-badge {
+    color: #ffffff;
+    background-color: #4d749f;
+    border-radius: 4px;
+    padding: 0 7px 1px 7px;
+    font-weight: bold;
+    text-align: center;
 }
 
 .box-content {
