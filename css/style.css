@@ -125,6 +125,12 @@ body {
     word-wrap: break-word;
 }
 
+.title-row {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
 .box-description {
     font-size: 13px;
     text-align: justify;
