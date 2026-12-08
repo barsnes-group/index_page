@@ -57,7 +57,7 @@ body {
     box-sizing: border-box;
     width: 299px;
     height: 155px;
-    float: right; /* starts exactly at the horizontal center, as in the original */
+    margin: 0 auto;
     border: 1px solid #d3d3d3;
     border-radius: 5px;
     background-color: #f5f5f5;
