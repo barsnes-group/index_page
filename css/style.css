@@ -131,6 +131,10 @@ body {
     white-space: nowrap;
 }
 
+.title-row img {
+    height: 55px;
+}
+
 .box-description {
     font-size: 13px;
     text-align: justify;
